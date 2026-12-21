@@ -1,8 +1,8 @@
 {
   "name": "moodboard",
   "displayName": "Moodboard",
-  "version": "1.0.1",
-  "description": "Build your 2027 moodboard (vision board) in Spanish or English: a magazine-style collage poster with your dreams, word of the year and quarterly goals. Free gift from @corigayoso. Disclosure: the finished moodboard carries a small credit \"Regalo de @corigayoso\" in one corner (ask and Claude removes it), and at the end the skill may mention @corigayoso's Instagram and her Reset de Energía planner. / Aviso: el moodboard lleva un crédito chico \"Regalo de @corigayoso\" en una esquina (pedí sacarlo y se saca) y al final la skill puede mencionar el Instagram y el planner de @corigayoso.",
+  "version": "1.0.2",
+  "description": "Build your 2027 moodboard (vision board) in Spanish or English: a magazine-style collage poster with your dreams, word of the year and quarterly goals. Created by @corigayoso, with thanks. / Creado por @corigayoso, con cariño.",
   "author": {
     "name": "Cori Gayoso"
   },
