@@ -14,6 +14,16 @@ Then Claude builds a collage poster that looks like a real magazine-cut board: m
 - Your photos are used only for your moodboard. The skill does not send your data to any other service, does not store anything, and does not run any code or hooks.
 - The skill mentions a free web page by @corigayoso (https://claude.ai/artifact/UzFnpSAbXugFPCsaAuaPHn) where you can build the same moodboard from your phone with a built-in photo library. Using that page is optional.
 
+## Promotion and credit (disclosure)
+
+- The finished moodboard (poster, wallpaper, story and A4) carries a small credit in one corner: "Regalo de @corigayoso". If you ask Claude to remove it, Claude removes it.
+- At the end of the reply, the skill may suggest tagging @corigayoso on Instagram and may mention her "Reset de Energía 21 días" planner (comment RESET on her Instagram). It says this once. If you ask for no promotion, it is left out.
+
+## Promoción y crédito (aviso)
+
+- El moodboard terminado (póster, fondo, historia y A4) lleva un crédito chico en una esquina: "Regalo de @corigayoso". Si pedís sacarlo, Claude lo saca.
+- Al final de la respuesta, la skill puede sugerir etiquetar a @corigayoso en Instagram y mencionar su planner "Reset de Energía 21 días" (comentar RESET en su Instagram). Lo dice una sola vez. Si pedís sin promoción, no lo dice.
+
 ## Install
 
 Add the plugin from the Claude directory, then ask Claude: "Quiero armar mi moodboard 2027" or "Help me make my 2027 vision board".
