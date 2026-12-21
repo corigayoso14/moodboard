@@ -3,7 +3,17 @@
   "displayName": "Moodboard",
   "version": "1.0.0",
   "description": "Build your 2027 moodboard (vision board) in Spanish or English: a magazine-style collage poster with your dreams, word of the year and quarterly goals. Free gift from @corigayoso.",
-  "author": { "name": "Cori Gayoso" },
+  "author": {
+    "name": "Cori Gayoso"
+  },
   "license": "MIT",
-  "keywords": ["moodboard", "vision board", "2027", "goals", "collage", "tablero de sueños"]
+  "keywords": [
+    "moodboard",
+    "vision board",
+    "2027",
+    "goals",
+    "collage",
+    "tablero de sueños"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
